@@ -1,8 +1,10 @@
 import { configureStore } from "@reduxjs/toolkit";
 import authReducer from './store-slices/authSlice'
+import financeReducer from './store-slices/financeSlice'
 export const store = configureStore({
     reducer: {
-        auth: authReducer
+        auth: authReducer,
+        finance: financeReducer
     }
 })
 
